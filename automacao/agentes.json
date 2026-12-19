@@ -1,0 +1,60 @@
+{
+  "agentes": [
+    {
+      "id": "coordenador",
+      "nome": "Coordenador",
+      "papel": "coordenador",
+      "ferramenta": "claude",
+      "modelo": "sonnet",
+      "ativo": true,
+      "ordem": 1,
+      "timeoutMin": 0,
+      "descricao": "Revisa, faz o QA e publica quando você aprova"
+    },
+    {
+      "id": "construtorA",
+      "nome": "Construtor A",
+      "papel": "construtor",
+      "ferramenta": "codex",
+      "modelo": "gpt-6.2-sol",
+      "ativo": false,
+      "ordem": 2,
+      "timeoutMin": 0,
+      "descricao": "Constrói no Effect House"
+    },
+    {
+      "id": "construtorB",
+      "nome": "Construtor B",
+      "papel": "construtor",
+      "ferramenta": "gemini",
+      "modelo": "",
+      "ativo": true,
+      "ordem": 1,
+      "timeoutMin": 0,
+      "descricao": "Reserva quando o A fica sem tokens"
+    },
+    {
+      "id": "construtorC",
+      "nome": "Construtor C",
+      "papel": "construtor",
+      "ferramenta": "opencode",
+      "modelo": "",
+      "ativo": true,
+      "ordem": 3,
+      "timeoutMin": 0,
+      "descricao": "Reserva gratuita pelo FreeLLMAPI",
+      "comEhai": true
+    },
+    {
+      "id": "auxiliar",
+      "nome": "Auxiliar",
+      "papel": "auxiliar",
+      "ferramenta": "opencode",
+      "modelo": "",
+      "ativo": true,
+      "ordem": 1,
+      "timeoutMin": 0,
+      "descricao": "Radar, briefings, fechamento e semanal (grátis)"
+    }
+  ]
+}

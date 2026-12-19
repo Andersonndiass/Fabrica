@@ -1,0 +1,21 @@
+{
+    "tools":  {
+                  "ehai_effect_delete":  false,
+                  "ehai_auth_logout":  false,
+                  "ehai_effect_publish":  false,
+                  "ehai_effect_submit":  false
+              },
+    "$schema":  "https://opencode.ai/config.json",
+    "mcp":  {
+                "ehai":  {
+                             "command":  [
+                                             "C:\\Users\\fande\\.ehai\\runtime\\current\\bin\\ehai.cmd",
+                                             "mcp",
+                                             "--workspace",
+                                             "D:\\filtro_ttk"
+                                         ],
+                             "type":  "local",
+                             "enabled":  true
+                         }
+            }
+}
