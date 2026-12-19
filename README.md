@@ -26,3 +26,14 @@ criar, editar, ligar/desligar, mudar a ordem dos construtores e excluir.
 - Ferramentas: Claude Code, Codex CLI, Gemini CLI, OpenCode (FreeLLMAPI) ou outro programa.
 - Sempre fica pelo menos 1 Coordenador e 1 Construtor ativos. Publicar exige Coordenador com Claude.
 - Cada alteração guarda a lista anterior em `backups/`.
+
+## Telas
+
+### Visao geral
+![Visao geral](docs/visao-geral.jpg)
+
+### Agentes
+![Agentes](docs/agentes.jpg)
+
+### Comandos
+![Comandos](docs/comandos.jpg)
